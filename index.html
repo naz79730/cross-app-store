@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electronics Accessories Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Electronics Accessories Store</h1>
+    <p>Our products and the products of our supplier. <a id="partner" target="_blank" rel="noopener">Visit the partner store</a></p>
+  </header>
+  <main>
+    <section>
+      <h2>Add or edit a product</h2>
+      <form id="form">
+        <input type="hidden" name="id">
+        <label>Name <input name="name" maxlength="100" required></label>
+        <label>Category <input name="category" maxlength="50"></label>
+        <label>Price (PLN) <input name="price" type="number" min="0" step="0.01" required></label>
+        <label class="wide">Description <input name="description" maxlength="500"></label>
+        <div class="wide">
+          <button type="submit">Save</button>
+          <button type="button" id="cancel" class="secondary">Cancel</button>
+        </div>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section>
+      <h2>Our products <span class="tag">own database</span></h2>
+      <div id="local" class="grid"></div>
+    </section>
+    <section>
+      <h2>External supplier products <span class="tag external">partner REST API</span></h2>
+      <p id="external-status"></p>
+      <div id="external" class="grid"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
