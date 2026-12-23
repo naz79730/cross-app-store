@@ -68,3 +68,13 @@ Response (201):
    The partner address can be changed with the `PARTNER_API_URL` secret.
 3. Put your function address in `config.json`.
 4. Run `python3 -m http.server 8000` and open http://localhost:8000.
+
+## Screenshots
+
+My application: **Our products** (my database) and **External supplier products** (partner's API) on the same page.
+
+![My application with local and external data](docs/local-and-external.png)
+
+The partner's application showing its own books and my products, which proves the integration works in both directions.
+
+![Partner application with my products](docs/partner-app.png)
